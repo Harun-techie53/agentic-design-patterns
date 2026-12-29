@@ -1,4 +1,4 @@
-# agentic-eng
+# Agentic Design Patterns
 
 The work in this project came from the Kaggle notebook [Day 1b: Agent Architectures](https://www.kaggle.com/code/kaggle5daysofai/day-1b-agent-architectures).
 
@@ -6,7 +6,7 @@ The work in this project came from the Kaggle notebook [Day 1b: Agent Architectu
 
 The diagrams below are from that notebook (Copyright 2025 Google LLC, [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)). The notebook uses Google's ADK; this project implements the same patterns with the Vercel AI SDK.
 
-### 1. Multi-agent team (LLM orchestrator)
+### 1. Dynamic Decision Workflow (LLM orchestrator)
 
 A coordinator agent calls specialist agents as tools. Code: [`decision-workflow.ts`](decision-workflow.ts). Here the results go back to the coordinator as tool results, not through a shared state.
 
