@@ -1,0 +1,23 @@
+{
+  "name": "agentic-eng",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "typecheck": "bun check",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "prettier": "^3.10.3"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.129",
+    "ai": "^7.1.22",
+    "zod": "^4.6.7"
+  }
+}
