@@ -1,5 +1,7 @@
 # agentic-eng
 
+The work in this project came from the Kaggle notebook [Day 1b: Agent Architectures](https://www.kaggle.com/code/kaggle5daysofai/day-1b-agent-architectures).
+
 To install dependencies:
 
 ```bash
